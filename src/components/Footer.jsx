@@ -51,7 +51,7 @@ export default function Footer() {
               Arcom Soluções Industriais
             </p>
             <p className="mt-1 font-sans text-[11px] font-semibold uppercase tracking-[0.14em] text-gold">
-              KCAL 360°
+              Arcom 360°
             </p>
 
             <p className="mt-5 max-w-sm text-[14px] leading-[1.65] text-white/60">
@@ -150,7 +150,7 @@ export default function Footer() {
             © {year} Arcom Soluções Industriais. Todos os direitos reservados.
           </p>
           <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.1em] text-white/50">
-            KCAL 360° · Ar comprimido industrial
+            Arcom 360° · Ar comprimido industrial
           </p>
         </div>
       </div>

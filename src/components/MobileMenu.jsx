@@ -122,7 +122,7 @@ export default function MobileMenu({ open, onClose }) {
               <p className="mt-1 text-[15px] text-ink/70">{WHATSAPP_DISPLAY}</p>
             </div>
             <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.12em] text-gold-deep">
-              KCAL 360°
+              Arcom 360°
             </span>
           </div>
         </div>

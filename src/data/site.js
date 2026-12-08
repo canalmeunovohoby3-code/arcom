@@ -56,6 +56,12 @@ export const SERVICES = [
     description:
       'Comercialização de peças para compressores e secadores de ar.',
     message: WHATSAPP_MESSAGES.parts,
+    image: {
+      src: '/images/servico-pecas.jpg',
+      alt: 'Peças e componentes para compressores e secadores',
+      label: 'Peças para compressores e secadores',
+      filename: 'servico-pecas.jpg',
+    },
   },
   {
     id: 'locacao',
@@ -63,6 +69,12 @@ export const SERVICES = [
     title: 'Locação de equipamentos',
     description: 'Locação de compressores e secadores de ar.',
     message: WHATSAPP_MESSAGES.rental,
+    image: {
+      src: '/images/servico-locacao.jpg',
+      alt: 'Compressores de ar disponíveis para locação',
+      label: 'Locação de equipamentos',
+      filename: 'servico-locacao.jpg',
+    },
   },
   {
     id: 'assistencia',

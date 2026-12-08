@@ -128,7 +128,7 @@ export default function Hero() {
           <div className="lg:col-span-6 xl:col-span-6">
             <p className="eyebrow text-gold-deep" data-reveal="left">
               <span className="eyebrow-line" aria-hidden="true" />
-              KCAL 360° / Ar comprimido industrial
+              Arcom 360° / Ar comprimido industrial
             </p>
 
             <h1 className="mt-5 font-display text-[2.55rem] font-semibold leading-[1.03] tracking-[-0.022em] sm:text-[3.3rem] lg:text-[3.9rem] xl:text-[4.2rem]">
@@ -211,10 +211,10 @@ export default function Hero() {
               style={{ '--reveal-delay': '150ms' }}
             >
               <ImageWithFallback
-                src="/images/hero.png"
+                src="/images/hero.jpg"
                 alt="Sistema de ar comprimido industrial com compressores"
                 label="Sistema de ar comprimido industrial"
-                filename="hero.png"
+                filename="hero.jpg"
                 fill
                 priority
                 prominent

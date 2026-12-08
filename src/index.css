@@ -64,6 +64,10 @@
     @apply py-20 lg:py-28;
   }
 
+  .brands-heading .eyebrow {
+    color: #5c605a;
+  }
+
   .eyebrow {
     @apply inline-flex items-center gap-3 font-sans text-[11px] font-semibold uppercase tracking-[0.16em];
   }

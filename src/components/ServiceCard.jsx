@@ -8,6 +8,7 @@ import {
   ArrowUpRight,
 } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
+import ImageWithFallback from './ImageWithFallback';
 import { whatsappLink } from '../data/site';
 
 const ICONS = {
@@ -22,21 +23,28 @@ const ICONS = {
 export default function ServiceCard({ service, index }) {
   const Icon = ICONS[service.icon] ?? Gauge;
   const featured = Boolean(service.featured);
+  const imageCard = Boolean(service.image);
   const span = service.span ?? '';
   const fullWidth = span === 'lg:col-span-3';
   const isWide = Boolean(span);
 
-  const surface = featured
-    ? 'border-graphite bg-graphite text-white'
-    : 'border-ink/10 bg-white text-ink hover:border-gold-dark/60';
+  const surface = imageCard
+    ? 'border-ink/10 bg-ink text-white'
+    : featured
+      ? 'border-graphite bg-graphite text-white'
+      : 'border-ink/10 bg-white text-ink hover:border-gold-dark/60';
 
-  const iconBox = featured
-    ? 'border-gold/40 bg-gold/10 text-gold'
-    : 'border-ink/15 text-ink group-hover:border-gold group-hover:text-gold-deep';
+  const iconBox = imageCard
+    ? 'border-white/30 bg-ink/25 text-white'
+    : featured
+      ? 'border-gold/40 bg-gold/10 text-gold'
+      : 'border-ink/15 text-ink group-hover:border-gold group-hover:text-gold-deep';
 
-  const cta = featured
-    ? 'text-gold hover:text-gold-light'
-    : 'text-ink/65 hover:text-ink';
+  const cta = imageCard
+    ? 'text-white hover:text-gold-light'
+    : featured
+      ? 'text-gold hover:text-gold-light'
+      : 'text-ink/65 hover:text-ink';
 
   return (
     <article
@@ -44,7 +52,7 @@ export default function ServiceCard({ service, index }) {
       className={`group relative flex h-full w-full flex-col overflow-hidden border p-6 transition-[border-color,transform,box-shadow] duration-300 hover:-translate-y-0.5 hover:shadow-[0_22px_48px_-36px_rgba(10,11,10,0.28)] lg:p-7 ${surface}`}
     >
       <span
-        className="absolute inset-x-0 top-0 h-0.5 origin-left scale-x-0 bg-gold transition-transform duration-500 group-hover:scale-x-100"
+        className="absolute inset-x-0 top-0 z-20 h-0.5 origin-left scale-x-0 bg-gold transition-transform duration-500 group-hover:scale-x-100"
         aria-hidden="true"
       />
 
@@ -54,6 +62,39 @@ export default function ServiceCard({ service, index }) {
           strokeWidth={0.7}
           aria-hidden="true"
         />
+      ) : null}
+
+      {featured ? (
+        <>
+          <div
+            className="pointer-events-none absolute inset-0 tech-grid opacity-20"
+            aria-hidden="true"
+          />
+          <Icon
+            className="pointer-events-none absolute -bottom-10 -right-6 h-48 w-48 text-white/[0.035]"
+            strokeWidth={0.7}
+            aria-hidden="true"
+          />
+        </>
+      ) : null}
+
+      {imageCard ? (
+        <>
+          <ImageWithFallback
+            src={service.image.src}
+            alt={service.image.alt}
+            label={service.image.label}
+            filename={service.image.filename}
+            fill
+            sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 100vw"
+            className="z-0"
+            imgClassName="z-0 transition-transform duration-700 group-hover:scale-[1.04]"
+          />
+          <div
+            className="pointer-events-none absolute inset-0 z-0 bg-gradient-to-t from-ink/95 via-ink/75 to-ink/30"
+            aria-hidden="true"
+          />
+        </>
       ) : null}
 
       {fullWidth ? (
@@ -95,7 +136,7 @@ export default function ServiceCard({ service, index }) {
           </a>
         </div>
       ) : (
-        <div className="relative flex h-full flex-col">
+        <div className="relative z-10 flex h-full flex-col">
           <div className="flex items-start justify-between gap-4">
             <span
               className={`flex h-12 w-12 shrink-0 items-center justify-center border transition-colors duration-300 ${iconBox}`}
@@ -104,7 +145,11 @@ export default function ServiceCard({ service, index }) {
             </span>
             <span
               className={`font-sans text-[11px] font-medium ${
-                featured ? 'text-white/60' : 'text-ink/60'
+                imageCard
+                  ? 'text-white/70'
+                  : featured
+                    ? 'text-white/60'
+                    : 'text-ink/60'
               }`}
             >
               {String(index + 1).padStart(2, '0')}
@@ -120,7 +165,11 @@ export default function ServiceCard({ service, index }) {
           </h3>
           <p
             className={`mt-2.5 text-[14px] leading-[1.65] ${
-              featured ? 'text-white/65' : 'text-ink/65'
+              imageCard
+                ? 'text-white/75'
+                : featured
+                  ? 'text-white/65'
+                  : 'text-ink/65'
             }`}
           >
             {service.description}

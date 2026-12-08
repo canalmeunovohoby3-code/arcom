@@ -77,9 +77,9 @@ export default function Kcal360() {
         <Reveal variant="left">
           <SectionHeading
             index="02"
-            kicker="Conceito KCAL 360°"
+            kicker="Conceito Arcom 360°"
             title="Um ciclo completo de atendimento para o seu sistema de ar comprimido."
-            intro="A KCAL 360° reúne as frentes da Arcom em torno de todas as etapas do sistema de ar comprimido — da análise ao fornecimento, da instalação à manutenção, da economia de energia à continuidade da produção."
+            intro="A Arcom 360° reúne as frentes da Arcom em torno de todas as etapas do sistema de ar comprimido — da análise ao fornecimento, da instalação à manutenção, da economia de energia à continuidade da produção."
           />
         </Reveal>
 
@@ -99,7 +99,7 @@ export default function Kcal360() {
                 <div>
                   <p className="eyebrow text-gold-deep">
                     <span className="eyebrow-line" aria-hidden="true" />
-                    Ciclo de atendimento
+                    Arcom 360° · Ciclo de atendimento
                   </p>
 
                   <div
@@ -171,7 +171,7 @@ export default function Kcal360() {
 
                     <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
                       <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.3em] text-gold-deep">
-                        KCAL
+                        Arcom
                       </span>
                       <span className="mt-1 font-display text-[3.3rem] font-semibold leading-none text-ink sm:text-[3.8rem]">
                         360<span className="text-gold-dark">°</span>
