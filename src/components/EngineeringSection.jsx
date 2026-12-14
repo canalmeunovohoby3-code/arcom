@@ -101,7 +101,7 @@ export default function EngineeringSection() {
                 <div
                   className="absolute inset-0"
                   role="img"
-                  aria-label="Projetos de sala de máquinas para sistema de ar comprimido"
+                  aria-label="Projetos de sala de máquinas e detecção de vazamentos"
                 >
                   <div className="project-slide project-slide-a" aria-hidden="true">
                     <ImageWithFallback
@@ -119,7 +119,7 @@ export default function EngineeringSection() {
                     <ImageWithFallback
                       src="/images/projeto-sala-de-maquinas-2.jpg"
                       alt=""
-                      label="Projeto de sala de máquinas"
+                      label="Detecção de vazamentos"
                       filename="projeto-sala-de-maquinas-2.jpg"
                       fill
                       prominent
@@ -132,13 +132,32 @@ export default function EngineeringSection() {
                   className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/75 via-transparent to-ink/10"
                   aria-hidden="true"
                 />
-                <div className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 border-t border-white/15 bg-ink/70 p-5">
+                <div
+                  className="project-caption project-caption-a absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 border-t border-white/15 bg-ink/70 p-5"
+                  aria-hidden="true"
+                >
                   <div>
                     <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.12em] text-gold">
                       Projetos de sala de máquinas
                     </p>
                     <p className="mt-1 text-[13.5px] text-white/65">
                       Sistemas de ar comprimido
+                    </p>
+                  </div>
+                  <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.1em] text-white/60">
+                    Engenharia
+                  </span>
+                </div>
+                <div
+                  className="project-caption project-caption-b absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 border-t border-white/15 bg-ink/70 p-5"
+                  aria-hidden="true"
+                >
+                  <div>
+                    <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.12em] text-gold">
+                      Detecção de vazamentos
+                    </p>
+                    <p className="mt-1 text-[13.5px] text-white/65">
+                      Análise da demanda de ar comprimido
                     </p>
                   </div>
                   <span className="font-sans text-[10px] font-semibold uppercase tracking-[0.1em] text-white/60">
