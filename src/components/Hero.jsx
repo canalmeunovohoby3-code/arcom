@@ -210,16 +210,36 @@ export default function Hero() {
               data-reveal="image"
               style={{ '--reveal-delay': '150ms' }}
             >
-              <ImageWithFallback
-                src="/images/hero.jpg"
-                alt="Sistema de ar comprimido industrial com compressores"
-                label="Sistema de ar comprimido industrial"
-                filename="hero.jpg"
-                fill
-                priority
-                prominent
-                sizes="(min-width: 1024px) 46vw, 100vw"
-              />
+              <div
+                className="absolute inset-0"
+                role="img"
+                aria-label="Sistemas de ar comprimido industrial"
+              >
+                <div className="hero-slide hero-slide-a" aria-hidden="true">
+                  <ImageWithFallback
+                    src="/images/hero.jpg"
+                    alt=""
+                    label="Sistema de ar comprimido industrial"
+                    filename="hero.jpg"
+                    fill
+                    priority
+                    prominent
+                    sizes="(min-width: 1024px) 46vw, 100vw"
+                  />
+                </div>
+                <div className="hero-slide hero-slide-b" aria-hidden="true">
+                  <ImageWithFallback
+                    src="/images/hero-2.jpg"
+                    alt=""
+                    label="Distribuidor autorizado HB"
+                    filename="hero-2.jpg"
+                    fill
+                    priority
+                    prominent
+                    sizes="(min-width: 1024px) 46vw, 100vw"
+                  />
+                </div>
+              </div>
               <div
                 className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/10 to-ink/25"
                 aria-hidden="true"

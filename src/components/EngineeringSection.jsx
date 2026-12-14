@@ -18,8 +18,8 @@ const ENGINEERING_ITEMS = [
   },
   {
     number: '03',
-    title: 'Instalações',
-    description: 'Instalações relacionadas aos sistemas de ar comprimido.',
+    title: 'Auditoria',
+    description: 'Detecção de Vazamentos e Análise da Demanda de Ar Comprimido',
   },
   {
     number: '04',
@@ -97,17 +97,37 @@ export default function EngineeringSection() {
                 className="absolute -left-4 -top-4 hidden h-24 w-24 border-l border-t border-gold/50 lg:block"
                 aria-hidden="true"
               />
-              <div className="cut-corner group relative aspect-[4/3] overflow-hidden bg-mist lg:aspect-[5/6]">
-                <ImageWithFallback
-                  src="/images/projeto-sala-de-maquinas.png"
-                  alt="Projeto de sala de máquinas para sistema de ar comprimido"
-                  label="Projeto de sala de máquinas"
-                  filename="projeto-sala-de-maquinas.png"
-                  fill
-                  prominent
-                  sizes="(min-width: 1024px) 48vw, 100vw"
-                  imgClassName="transition-transform duration-700 group-hover:scale-[1.03]"
-                />
+              <div className="cut-corner group relative aspect-[4/5] overflow-hidden bg-mist lg:aspect-[5/6]">
+                <div
+                  className="absolute inset-0"
+                  role="img"
+                  aria-label="Projetos de sala de máquinas para sistema de ar comprimido"
+                >
+                  <div className="project-slide project-slide-a" aria-hidden="true">
+                    <ImageWithFallback
+                      src="/images/projeto-sala-de-maquinas-1.jpg"
+                      alt=""
+                      label="Projeto de sala de máquinas"
+                      filename="projeto-sala-de-maquinas-1.jpg"
+                      fill
+                      prominent
+                      sizes="(min-width: 1024px) 48vw, 100vw"
+                      imgClassName="transition-transform duration-700 group-hover:scale-[1.03]"
+                    />
+                  </div>
+                  <div className="project-slide project-slide-b" aria-hidden="true">
+                    <ImageWithFallback
+                      src="/images/projeto-sala-de-maquinas-2.jpg"
+                      alt=""
+                      label="Projeto de sala de máquinas"
+                      filename="projeto-sala-de-maquinas-2.jpg"
+                      fill
+                      prominent
+                      sizes="(min-width: 1024px) 48vw, 100vw"
+                      imgClassName="transition-transform duration-700 group-hover:scale-[1.03]"
+                    />
+                  </div>
+                </div>
                 <div
                   className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/75 via-transparent to-ink/10"
                   aria-hidden="true"
@@ -144,10 +164,10 @@ export default function EngineeringSection() {
             <div className="relative grid lg:grid-cols-12">
               <div className="group relative min-h-[280px] overflow-hidden lg:col-span-6 lg:min-h-full lg:border-r lg:border-ink/10">
                 <ImageWithFallback
-                  src="/images/dutos-exaustao.png"
+                  src="/images/dutos-exaustao.jpg"
                   alt="Dutos para exaustão de ar quente de compressores"
                   label="Dutos para exaustão de ar quente"
-                  filename="dutos-exaustao.png"
+                  filename="dutos-exaustao.jpg"
                   fill
                   prominent
                   sizes="(min-width: 1024px) 50vw, 100vw"

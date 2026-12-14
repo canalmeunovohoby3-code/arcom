@@ -77,6 +77,28 @@
     animation: hero-phrase-cycle 3s linear infinite both;
   }
 
+  .hero-slide {
+    position: absolute;
+    inset: 0;
+    animation: hero-slide 10s ease-in-out infinite;
+    will-change: opacity;
+  }
+
+  .hero-slide-b {
+    animation-delay: -5s;
+  }
+
+  .project-slide {
+    position: absolute;
+    inset: 0;
+    animation: project-slide 600s ease-in-out infinite;
+    will-change: opacity;
+  }
+
+  .project-slide-b {
+    animation-delay: -300s;
+  }
+
   .hero-word {
     display: inline-block;
     white-space: nowrap;
@@ -443,6 +465,34 @@
   }
 }
 
+@keyframes hero-slide {
+  0%,
+  42% {
+    opacity: 1;
+  }
+  50%,
+  92% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes project-slide {
+  0%,
+  49.6% {
+    opacity: 1;
+  }
+  50%,
+  99.6% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
 @keyframes hero-phrase-cycle {
   0%,
   88% {
@@ -522,6 +572,16 @@
   .hero-letter {
     animation: hero-letter-fade 0.45s ease var(--letter-delay, 0ms) 1 both !important;
     top: 0 !important;
+  }
+
+  .hero-slide {
+    animation-duration: 10s !important;
+    animation-iteration-count: infinite !important;
+  }
+
+  .project-slide {
+    animation-duration: 600s !important;
+    animation-iteration-count: infinite !important;
   }
 
   .marquee-track {
