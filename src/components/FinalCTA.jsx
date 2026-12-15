@@ -23,9 +23,14 @@ export default function FinalCTA() {
             <h2 className="mt-4 max-w-3xl font-display text-[1.95rem] font-semibold leading-[1.08] tracking-[-0.018em] sm:text-[2.65rem] lg:text-[3.2rem]">
               Precisa de uma solução para seu sistema de ar comprimido?
             </h2>
-            <p className="mt-5 max-w-xl text-[15.5px] leading-[1.65] text-ink/75">
-              Fale com a equipe da Arcom e solicite um orçamento pelo WhatsApp.
-            </p>
+            <div className="mt-6 max-w-xl border border-white/10 border-l-4 border-l-gold bg-ink p-5 text-white shadow-[0_22px_50px_-32px_rgba(0,0,0,0.65)] sm:p-6">
+              <p className="text-[17px] font-medium leading-[1.5] text-white/95 sm:text-[19px] lg:text-[21px]">
+                Fale com a equipe da Arcom e solicite um{' '}
+                <span className="text-gradient-gold font-bold">
+                  orçamento pelo WhatsApp.
+                </span>
+              </p>
+            </div>
           </Reveal>
 
           <Reveal delay={120} className="lg:col-span-4" variant="up">

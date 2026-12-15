@@ -193,6 +193,23 @@ export default function Hero() {
                 </div>
               </div>
             </div>
+
+            <div
+              className="mt-5 inline-flex max-w-full items-center gap-4 border border-ink/10 border-l-4 border-l-gold bg-white px-4 py-3 shadow-[0_18px_36px_-28px_rgba(10,11,10,0.35)]"
+              data-reveal="up"
+              style={{ '--reveal-delay': '420ms' }}
+            >
+              <span
+                className="font-display text-[2.5rem] font-bold leading-none text-gold-deep"
+                aria-hidden="true"
+              >
+                30<span className="align-top text-[1.35rem]">+</span>
+              </span>
+              <p className="max-w-[210px] font-sans text-[11px] font-semibold uppercase leading-[1.45] tracking-[0.1em] text-ink/65 sm:text-[12px]">
+                <span className="sr-only">Mais de 30 </span>
+                Anos de experiência no mercado
+              </p>
+            </div>
           </div>
 
           <div className="relative lg:col-span-6 lg:pl-6">

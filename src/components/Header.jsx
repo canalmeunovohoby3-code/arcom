@@ -1,7 +1,13 @@
 import { useCallback, useState } from 'react';
-import { Menu } from 'lucide-react';
+import { Menu, Phone } from 'lucide-react';
 import { useScrolled } from '../hooks/useReveal';
-import { NAV_LINKS, WHATSAPP_MESSAGES, whatsappLink } from '../data/site';
+import {
+  NAV_LINKS,
+  PHONE_DISPLAY,
+  PHONE_HREF,
+  WHATSAPP_MESSAGES,
+  whatsappLink,
+} from '../data/site';
 import Logo from './Logo';
 import MobileMenu from './MobileMenu';
 import WhatsAppIcon from './WhatsAppIcon';
@@ -37,6 +43,24 @@ export default function Header() {
           </nav>
 
           <div className="flex items-center gap-3">
+            <a
+              href={PHONE_HREF}
+              aria-label={`Ramal da empresa: ${PHONE_DISPLAY}`}
+              className="hidden items-center gap-2.5 border-r border-ink/10 pr-4 transition-colors hover:text-gold-deep md:flex"
+            >
+              <span className="flex h-8 w-8 shrink-0 items-center justify-center border border-ink/15 text-gold-deep">
+                <Phone size={14} strokeWidth={1.7} aria-hidden="true" />
+              </span>
+              <span className="text-left leading-tight">
+                <span className="block font-sans text-[9px] font-semibold uppercase tracking-[0.12em] text-ink/60">
+                  Ramal da empresa
+                </span>
+                <span className="block font-sans text-[13px] font-semibold tracking-[0.01em] text-ink">
+                  {PHONE_DISPLAY}
+                </span>
+              </span>
+            </a>
+
             <a
               href={whatsappLink(WHATSAPP_MESSAGES.main)}
               target="_blank"

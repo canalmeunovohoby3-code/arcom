@@ -1,7 +1,12 @@
 ﻿export const WHATSAPP_NUMBER = '5516996213751';
 export const WHATSAPP_DISPLAY = '(16) 99621-3751';
-export const INSTAGRAM_URL = 'https://www.instagram.com/kcalengenharia/';
-export const INSTAGRAM_HANDLE = 'Kcal Engenharia';
+export const PHONE_DISPLAY = '(16) 3968-5000';
+export const PHONE_HREF = 'tel:+551639685000';
+export const INSTAGRAM_URL = 'https://www.instagram.com/arcomsolucoesindustriais';
+export const FACEBOOK_URL = 'https://www.facebook.com/arcomsolucoesindustriais';
+export const LOCATION_URL = 'https://share.google/Se9xsrNnqqu1ABwUb';
+export const LOCATION_ADDRESS =
+  'Rua Hélio Pinto Cardoso, 80 - Jardim Itapora, Ribeirão Preto - SP, 14092-250';
 
 export const WHATSAPP_MESSAGES = {
   main: 'Olá! Vim pelo site da Arcom Soluções Industriais e gostaria de solicitar um orçamento.',

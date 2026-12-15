@@ -1,6 +1,16 @@
 import { useEffect, useRef } from 'react';
-import { X } from 'lucide-react';
-import { NAV_LINKS, WHATSAPP_DISPLAY, WHATSAPP_MESSAGES, whatsappLink } from '../data/site';
+import { Facebook, Instagram, MapPin, Phone, X } from 'lucide-react';
+import {
+  FACEBOOK_URL,
+  INSTAGRAM_URL,
+  LOCATION_URL,
+  NAV_LINKS,
+  PHONE_DISPLAY,
+  PHONE_HREF,
+  WHATSAPP_DISPLAY,
+  WHATSAPP_MESSAGES,
+  whatsappLink,
+} from '../data/site';
 import Logo from './Logo';
 import WhatsAppIcon from './WhatsAppIcon';
 
@@ -114,6 +124,56 @@ export default function MobileMenu({ open, onClose }) {
             <WhatsAppIcon className="h-4 w-4" />
             Falar no WhatsApp
           </a>
+
+          <a
+            href={PHONE_HREF}
+            aria-label={`Ramal da empresa: ${PHONE_DISPLAY}`}
+            className="flex items-center gap-3 border border-ink/15 px-3.5 py-3 text-ink transition-colors hover:border-gold-deep hover:text-gold-deep"
+          >
+            <Phone size={16} strokeWidth={1.6} className="shrink-0 text-gold-deep" aria-hidden="true" />
+            <span>
+              <span className="block font-sans text-[9px] font-semibold uppercase tracking-[0.12em] text-ink/60">
+                Ramal da empresa
+              </span>
+              <span className="mt-1 block text-[14px] font-semibold text-ink">
+                {PHONE_DISPLAY}
+              </span>
+            </span>
+          </a>
+
+          <div className="grid gap-2">
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram da Arcom Soluções Industriais"
+              className="flex items-center gap-3 border border-ink/15 px-3.5 py-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-ink transition-colors hover:border-gold-deep hover:text-gold-deep"
+            >
+              <Instagram size={16} strokeWidth={1.6} className="shrink-0 text-gold-deep" aria-hidden="true" />
+              Instagram
+            </a>
+            <a
+              href={FACEBOOK_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook da Arcom Soluções Industriais"
+              className="flex items-center gap-3 border border-ink/15 px-3.5 py-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-ink transition-colors hover:border-gold-deep hover:text-gold-deep"
+            >
+              <Facebook size={16} strokeWidth={1.6} className="shrink-0 text-gold-deep" aria-hidden="true" />
+              Facebook
+            </a>
+            <a
+              href={LOCATION_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Localização / Como chegar — Arcom Soluções Industriais"
+              className="flex items-center gap-3 border border-ink/15 px-3.5 py-3 text-[12px] font-semibold uppercase tracking-[0.08em] text-ink transition-colors hover:border-gold-deep hover:text-gold-deep"
+            >
+              <MapPin size={16} strokeWidth={1.6} className="shrink-0 text-gold-deep" aria-hidden="true" />
+              Localização / Como chegar
+            </a>
+          </div>
+
           <div className="flex items-center justify-between gap-4 border-t border-ink/10 pt-5">
             <div>
               <p className="font-sans text-[10px] font-semibold uppercase tracking-[0.12em] text-ink/65">
